@@ -1,0 +1,47 @@
+# --- Universal Build Artifacts ---
+build/
+dist/
+out/
+bin/
+obj/
+
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# --- C/C++ Specific ---
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+core
+*.log
+
+# --- Java Specific ---
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Node.js/Web Specific ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- OS/Metadata ---
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
