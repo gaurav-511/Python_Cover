@@ -2,15 +2,12 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "AXIOM: Build & Run Python",
+            "label": "Python: Run (F7)",
             "type": "shell",
-            "command": "${workspaceFolder}/.venv/bin/python",
+            "command": "${workspaceFolder}/run_python.sh",
             "args": [
                 "${file}"
             ],
-            "options": {
-                "cwd": "${workspaceFolder}/src"
-            },
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -19,7 +16,22 @@
                 "reveal": "always",
                 "panel": "new",
                 "focus": true,
-                "clear": true
+                "clear": true,
+                "close": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Git: Push & Auto-Commit (F8)",
+            "type": "shell",
+            "command": "${workspaceFolder}/push_git.sh",
+            "group": "none",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new",
+                "focus": true,
+                "clear": true,
+                "close": true
             },
             "problemMatcher": []
         }
