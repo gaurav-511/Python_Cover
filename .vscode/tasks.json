@@ -2,9 +2,9 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Python: Run (F7)",
+            "label": "Universal: Run (F7)",
             "type": "shell",
-            "command": "${workspaceFolder}/run_python.sh",
+            "command": "${workspaceFolder}/run_code.sh",
             "args": [
                 "${file}"
             ],
@@ -22,9 +22,9 @@
             "problemMatcher": []
         },
         {
-            "label": "Git: Push & Auto-Commit (F8)",
+            "label": "Universal: Push (F8)",
             "type": "shell",
-            "command": "${workspaceFolder}/push_git.sh",
+            "command": "${workspaceFolder}/push_code.sh",
             "group": "none",
             "presentation": {
                 "reveal": "always",
