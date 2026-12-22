@@ -1,37 +1,43 @@
 {
     "version": "2.0.0",
     "tasks": [
-        {
-            "label": "Universal: Run (F7)",
-            "type": "shell",
-            "command": "${workspaceFolder}/run_code.sh",
-            "args": [
-                "${file}"
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "presentation": {
-                "reveal": "always",
-                "panel": "new",
-                "focus": true,
-                "clear": true,
-                "close": true
-            },
-            "problemMatcher": []
-        },
+{
+    "label": "Universal: Run (F7)",
+    "type": "shell",
+    "command": "/bin/bash",
+    "args": [
+        "${workspaceFolder}/dispatcher.sh",
+        "run",
+        "${file}"
+    ],
+    "group": {
+        "kind": "build",
+        "isDefault": true
+    },
+    "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true,
+        "showReuseMessage": false, 
+        "close": false
+    },
+    "problemMatcher": []
+},
         {
             "label": "Universal: Push (F8)",
             "type": "shell",
-            "command": "${workspaceFolder}/push_code.sh",
+            "command": "/bin/bash",
+            "args": [
+                "${workspaceFolder}/dispatcher.sh",
+                "push",
+                "${file}"
+            ],
             "group": "none",
             "presentation": {
                 "reveal": "always",
-                "panel": "new",
+                "panel": "shared",
                 "focus": true,
-                "clear": true,
-                "close": true
+                "clear": true
             },
             "problemMatcher": []
         }
